@@ -11,7 +11,9 @@ piperr houses all the functions for the Piper Center data analysis team. This in
   * Unique Engagement
   * Cumulative Engagement
 * Survey Analysis
+  * importSheet
   * surveyPivot
+  * collate_csv
 * Visualization
-  * engagePlot
-  * theme_piper
+  * engagePlot (deprecated)
+  * theme_piper (under construction)
